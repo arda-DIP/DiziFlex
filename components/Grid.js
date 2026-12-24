@@ -14,7 +14,7 @@ export default function Grid({ items }) {
   return (
     <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
       {items.map((i) => (
-        <Link key={i.id} href={`/title/${i.id}`} className="group">
+        <Link key={i.id} href={`/detay?id=${i.id}`} className="group">
           <Poster item={i} />
           <p className="mt-2 font-semibold group-hover:text-isik">{i.title}</p>
           <p className="flex gap-3 text-sm text-soluk">

@@ -11,3 +11,9 @@ http://localhost:3000 adresini açın. Supabase olmadan örnek verilerle çalı�
 4. `npm run dev` komutunu yeniden başlatın.
 
 İçerik eklemek için `titles` tablosunu kullanın. `trailer_url` için YouTube embed adresi girin.
+
+## Android uygulaması
+GitHub: kodu yükleyin, Actions > "Android APK" çalışması bitince `sahne-apk` dosyasını indirin.
+Supabase için Settings > Secrets and variables > Actions altına iki değişkeni ekleyin.
+
+Bilgisayarda (Android Studio ile): `npm install`, `npx cap add android`, `npm run android`, `npx cap open android`.

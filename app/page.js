@@ -22,7 +22,7 @@ export default function Home() {
         <section className="mb-8 rounded-2xl border-l-8 border-isik bg-perde p-6 sm:p-12">
           <h1 className="text-4xl font-extrabold sm:text-6xl">{hero.title}</h1>
           <p className="my-4 max-w-xl text-soluk">{hero.description}</p>
-          <Link href={`/title/${hero.id}`} className="btn"><Icon icon={faPlay} />İncele</Link>
+          <Link href={`/detay?id=${hero.id}`} className="btn"><Icon icon={faPlay} />İncele</Link>
         </section>
       )}
       <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:justify-between">

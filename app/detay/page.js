@@ -1,13 +1,13 @@
 'use client';
-import { useEffect, useState } from 'react';
-import { useParams, useRouter } from 'next/navigation';
+import { Suspense, useEffect, useState } from 'react';
+import { useSearchParams, useRouter } from 'next/navigation';
 import { FontAwesomeIcon as Icon } from '@fortawesome/react-fontawesome';
 import { faHeart, faStar } from '@fortawesome/free-solid-svg-icons';
 import { Poster } from '@/components/Grid';
 import { getTitles } from '@/lib/data';
 import { supabase } from '@/lib/supabase';
-export default function Detail() {
-  const { id } = useParams();
+function Detail() {
+  const id = useSearchParams().get('id');
   const router = useRouter();
   const [item, setItem] = useState();
   const [fav, setFav] = useState(false);
@@ -43,3 +43,4 @@ export default function Detail() {
     </div>
   );
 }
+export default function Page() { return <Suspense><Detail /></Suspense>; }
