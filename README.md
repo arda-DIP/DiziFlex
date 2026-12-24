@@ -1,0 +1,2 @@
+# DiziFlex
+Dizi,Film Platformu
