@@ -1,0 +1,6 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-gece text-violet-50;font-family:Figtree,system-ui,sans-serif}
+h1,h2{font-family:'Bricolage Grotesque',system-ui,sans-serif}
+.btn{@apply inline-flex items-center gap-2 rounded-full bg-isik px-5 py-2.5 font-semibold text-gece hover:brightness-110}
+.input{@apply w-full rounded-lg bg-perde px-4 py-2.5 outline-none focus:ring-2 focus:ring-isik}
+:focus-visible{outline:2px solid #ffb627;outline-offset:2px}
